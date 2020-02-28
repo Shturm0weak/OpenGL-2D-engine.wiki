@@ -12,4 +12,4 @@ Features that the engine has right now:
 * Font rendering
 * ImGui editor
 * Collision
-and other small things.
+And other small things.
